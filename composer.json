@@ -1,7 +1,7 @@
 {
     "name": "user/14.05.2020",
     "require": {
-        "nesbot/carbon": "^2.34"
+        "nesbot/carbon": "^3.15"
     },
     "authors": [
         {
